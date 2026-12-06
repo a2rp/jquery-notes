@@ -89,6 +89,7 @@ Quickly find selector, event, effect, DOM, traversal, AJAX, utility, attribute, 
 - [Chapter 039 - Selector Methods Quick Reference](./chapters/039-selector-methods-quick-reference.md)
 - [Chapter 040 - Event Methods Quick Reference](./chapters/040-event-methods-quick-reference.md)
 - [Chapter 041 - Effects Methods Quick Reference](./chapters/041-effects-methods-quick-reference.md)
+- [Chapter 042 - HTML and DOM Methods Quick Reference](./chapters/042-html-and-dom-methods-quick-reference.md)
 
 ## Safe, accessible interaction
 
