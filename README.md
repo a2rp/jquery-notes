@@ -19,6 +19,7 @@ A beginner-first, hands-on path for understanding jQuery and using it to select 
 Understand jQuery's role, include it in a page, and select elements and respond to user actions.
 
 - [Chapter 001 - See the jQuery Learning Roadmap](./chapters/001-see-the-jquery-learning-roadmap.md)
+- [Chapter 002 - Understand jQuery and Its Role](./chapters/002-understand-jquery-and-its-role.md)
 
 ## Safe, accessible interaction
 
