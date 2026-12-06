@@ -30,6 +30,7 @@ Understand jQuery's role, include it in a page, and select elements and respond 
 Control visibility, fades, slides, animation queues, callbacks, and chaining.
 
 - [Chapter 007 - Show and Hide Content](./chapters/007-show-and-hide-content.md)
+- [Chapter 008 - Fade Elements Smoothly](./chapters/008-fade-elements-smoothly.md)
 
 ## Safe, accessible interaction
 
