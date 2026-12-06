@@ -49,6 +49,12 @@ Read and update content, create or remove elements, manage classes and styles, a
 - [Chapter 019 - Read and Change CSS Styles](./chapters/019-read-and-change-css-styles.md)
 - [Chapter 020 - Measure Element Dimensions](./chapters/020-measure-element-dimensions.md)
 
+### Chapters 021-025 - DOM Traversal
+
+Move through ancestors, descendants, siblings, and filtered selections.
+
+- [Chapter 021 - Traverse the DOM Tree](./chapters/021-traverse-the-dom-tree.md)
+
 ## Safe, accessible interaction
 
 Prefer semantic HTML and keyboard-friendly behavior. Use `.text()` for untrusted text, bind values instead of building executable code, and test interactions with a keyboard as well as a pointer.
