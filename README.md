@@ -56,6 +56,7 @@ Move through ancestors, descendants, siblings, and filtered selections.
 - [Chapter 021 - Traverse the DOM Tree](./chapters/021-traverse-the-dom-tree.md)
 - [Chapter 022 - Find Ancestor Elements](./chapters/022-find-ancestor-elements.md)
 - [Chapter 023 - Find Descendant Elements](./chapters/023-find-descendant-elements.md)
+- [Chapter 024 - Move Between Siblings](./chapters/024-move-between-siblings.md)
 
 ## Safe, accessible interaction
 
