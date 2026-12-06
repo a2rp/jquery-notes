@@ -32,6 +32,7 @@ Control visibility, fades, slides, animation queues, callbacks, and chaining.
 - [Chapter 007 - Show and Hide Content](./chapters/007-show-and-hide-content.md)
 - [Chapter 008 - Fade Elements Smoothly](./chapters/008-fade-elements-smoothly.md)
 - [Chapter 009 - Slide Panels Open and Closed](./chapters/009-slide-panels-open-and-closed.md)
+- [Chapter 010 - Animate Elements Safely](./chapters/010-animate-elements-safely.md)
 
 ## Safe, accessible interaction
 
