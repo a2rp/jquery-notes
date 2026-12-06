@@ -75,6 +75,7 @@ Refine selections, combine APIs in examples, complete solved checks, and follow 
 - [Chapter 030 - Filter and Refine Selections](./chapters/030-filter-and-refine-selections.md)
 - [Chapter 031 - Review Core jQuery Concepts](./chapters/031-review-core-jquery-concepts.md)
 - [Chapter 032 - Build Practical jQuery Examples](./chapters/032-build-practical-jquery-examples.md)
+- [Chapter 033 - Set Up a Browser-Based Practice Workspace](./chapters/033-set-up-a-browser-based-practice-workspace.md)
 
 ## Safe, accessible interaction
 
