@@ -86,6 +86,7 @@ Refine selections, combine APIs in examples, complete solved checks, and follow 
 Quickly find selector, event, effect, DOM, traversal, AJAX, utility, attribute, and property patterns.
 
 - [Chapter 038 - Navigate the jQuery API Reference](./chapters/038-navigate-the-jquery-api-reference.md)
+- [Chapter 039 - Selector Methods Quick Reference](./chapters/039-selector-methods-quick-reference.md)
 
 ## Safe, accessible interaction
 
