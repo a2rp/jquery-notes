@@ -25,6 +25,12 @@ Understand jQuery's role, include it in a page, and select elements and respond 
 - [Chapter 005 - Select Page Elements](./chapters/005-select-page-elements.md)
 - [Chapter 006 - Respond to Page Events](./chapters/006-respond-to-page-events.md)
 
+### Chapters 007-013 - Effects and Timing
+
+Control visibility, fades, slides, animation queues, callbacks, and chaining.
+
+- [Chapter 007 - Show and Hide Content](./chapters/007-show-and-hide-content.md)
+
 ## Safe, accessible interaction
 
 Prefer semantic HTML and keyboard-friendly behavior. Use `.text()` for untrusted text, bind values instead of building executable code, and test interactions with a keyboard as well as a pointer.
