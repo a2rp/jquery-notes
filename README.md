@@ -22,6 +22,7 @@ Understand jQuery's role, include it in a page, and select elements and respond 
 - [Chapter 002 - Understand jQuery and Its Role](./chapters/002-understand-jquery-and-its-role.md)
 - [Chapter 003 - Set Up a jQuery Page](./chapters/003-set-up-a-jquery-page.md)
 - [Chapter 004 - Read jQuery Syntax](./chapters/004-read-jquery-syntax.md)
+- [Chapter 005 - Select Page Elements](./chapters/005-select-page-elements.md)
 
 ## Safe, accessible interaction
 
