@@ -81,6 +81,12 @@ Refine selections, combine APIs in examples, complete solved checks, and follow 
 - [Chapter 036 - Follow a jQuery Learning Syllabus](./chapters/036-follow-a-jquery-learning-syllabus.md)
 - [Chapter 037 - Plan a Consistent jQuery Study Routine](./chapters/037-plan-a-consistent-jquery-study-routine.md)
 
+### Chapters 038-046 - Reference Guides
+
+Quickly find selector, event, effect, DOM, traversal, AJAX, utility, attribute, and property patterns.
+
+- [Chapter 038 - Navigate the jQuery API Reference](./chapters/038-navigate-the-jquery-api-reference.md)
+
 ## Safe, accessible interaction
 
 Prefer semantic HTML and keyboard-friendly behavior. Use `.text()` for untrusted text, bind values instead of building executable code, and test interactions with a keyboard as well as a pointer.
