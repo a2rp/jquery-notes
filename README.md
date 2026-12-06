@@ -79,6 +79,7 @@ Refine selections, combine APIs in examples, complete solved checks, and follow 
 - [Chapter 034 - Check Understanding with a Solved Quiz](./chapters/034-check-understanding-with-a-solved-quiz.md)
 - [Chapter 035 - Practice jQuery with Solved Exercises](./chapters/035-practice-jquery-with-solved-exercises.md)
 - [Chapter 036 - Follow a jQuery Learning Syllabus](./chapters/036-follow-a-jquery-learning-syllabus.md)
+- [Chapter 037 - Plan a Consistent jQuery Study Routine](./chapters/037-plan-a-consistent-jquery-study-routine.md)
 
 ## Safe, accessible interaction
 
