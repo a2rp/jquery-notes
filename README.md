@@ -2,7 +2,7 @@
 
 A beginner-first, hands-on path for understanding jQuery and using it to select page elements, respond to events, update the DOM, create effects, traverse related elements, and send asynchronous requests. Each chapter uses original explanations, runnable snippets, solved exercises, and a coding challenge with its solution.
 
-**Course size:** 46 planned chapters across 8 learning sections. Chapters are being added in order; every completed chapter includes its solved practice and is pushed separately.
+**Course size:** 46 numbered chapters across 8 learning sections. The complete sequence is available below, with original explanations, runnable examples, solved practice, and quick-reference guides.
 
 ## How to use these notes
 

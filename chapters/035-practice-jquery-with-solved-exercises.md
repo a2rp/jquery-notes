@@ -54,15 +54,88 @@ $("#tab").on("click", function () {
 
 ### Exercise 2
 
-How can you confirm that you understood this topic instead of only recognizing its vocabulary?
+Show the number of `.notice` elements.
 
-**Solution:** Recreate one example without looking, run it, and explain why each selector and method is used.
+**Solution:**
+
+~~~js
+const noticeCount = $(".notice").length;
+~~~
 
 ### Exercise 3
 
-What should you do if your result differs from your prediction?
+Set `#status` to `Saved` and add class `success`.
 
-**Solution:** Check the console, verify the HTML and selector, inspect the matched elements, and reduce the example until the mismatch is clear.
+**Solution:**
+
+~~~js
+$("#status").text("Saved").addClass("success");
+~~~
+
+### Exercise 4
+
+Read the current value of `#email` and trim surrounding whitespace.
+
+**Solution:**
+
+~~~js
+const email = $("#email").val().trim();
+~~~
+
+### Exercise 5
+
+Use delegation so a future `.remove-row` button removes its containing row.
+
+**Solution:**
+
+~~~js
+$("#table-body").on("click", ".remove-row", function () {
+  $(this).closest("tr").remove();
+});
+~~~
+
+### Exercise 6
+
+When `#query` changes, show only list items whose text contains the query, without case sensitivity.
+
+**Solution:**
+
+~~~js
+$("#query").on("input", function () {
+  const query = $(this).val().toLowerCase();
+  $("#items li").each(function () {
+    $(this).toggle($(this).text().toLowerCase().includes(query));
+  });
+});
+~~~
+
+### Exercise 7
+
+After a fade-out completes, remove `#toast` from the document.
+
+**Solution:**
+
+~~~js
+$("#toast").fadeOut(200, function () {
+  $(this).remove();
+});
+~~~
+
+### Exercise 8
+
+Load JSON from `/api/profile`, show its display name as text, and show an error if the request fails.
+
+**Solution:**
+
+~~~js
+$.getJSON("/api/profile")
+  .done(function (profile) {
+    $("#display-name").text(profile.displayName);
+  })
+  .fail(function () {
+    $("#status").text("Profile could not be loaded.");
+  });
+~~~
 
 ## Coding challenge: Use a GET request to load JSON items, render each title as a list item, and show an error message if it fails.
 

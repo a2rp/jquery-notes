@@ -34,19 +34,39 @@ Do not treat a correct-looking output as proof that code is safe; review how unt
 
 ## Quick questions with answers
 
-1. **What does $('.item').length return?** The number of matched item elements.
-2. **How do you cancel a form's default navigation?** Call event.preventDefault() in its submit handler.
-3. **What is a good next step after reading?** Type the example, predict its result, then modify one part and explain the difference.
+Try all ten questions before revealing the answer key.
+
+1. What does `$(".item").length` return?
+2. Which method reads the current value of an input?
+3. Which method safely writes a plain-text message?
+4. What method registers a click handler?
+5. How do you prevent a form's default submission?
+6. Which method finds the nearest matching ancestor?
+7. Which method selects direct children only?
+8. What does `.eq(2)` select?
+9. Which AJAX callback runs for success or failure?
+10. What is the benefit of delegated event handling?
+
+### Solved answer key
+
+1. The number of matched `.item` elements.
+2. `.val()`.
+3. `.text(value)`.
+4. `.on("click", handler)`.
+5. Call `event.preventDefault()` inside the submit handler.
+6. `.closest(selector)`.
+7. `.children(selector)`.
+8. The third element in the collection, because indexing starts at zero.
+9. `.always(callback)`.
+10. A handler attached to a stable ancestor can handle matching descendants added later.
 
 ## Exercises with solved answers
 
 ### Exercise 1
 
-Which method selects the nearest ancestor matching .card?
+Which method selects the nearest ancestor matching `.card`?
 
-**Solution:**
-
-Use .closest('.card').
+**Solution:** Use `.closest(".card")`.
 
 ### Exercise 2
 
