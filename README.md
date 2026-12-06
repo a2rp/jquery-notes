@@ -73,6 +73,7 @@ Understand asynchronous requests, load fragments, submit data, and coexist with 
 Refine selections, combine APIs in examples, complete solved checks, and follow a study path.
 
 - [Chapter 030 - Filter and Refine Selections](./chapters/030-filter-and-refine-selections.md)
+- [Chapter 031 - Review Core jQuery Concepts](./chapters/031-review-core-jquery-concepts.md)
 
 ## Safe, accessible interaction
 
