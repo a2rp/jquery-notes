@@ -87,6 +87,7 @@ Quickly find selector, event, effect, DOM, traversal, AJAX, utility, attribute, 
 
 - [Chapter 038 - Navigate the jQuery API Reference](./chapters/038-navigate-the-jquery-api-reference.md)
 - [Chapter 039 - Selector Methods Quick Reference](./chapters/039-selector-methods-quick-reference.md)
+- [Chapter 040 - Event Methods Quick Reference](./chapters/040-event-methods-quick-reference.md)
 
 ## Safe, accessible interaction
 
