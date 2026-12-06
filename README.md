@@ -42,6 +42,7 @@ Control visibility, fades, slides, animation queues, callbacks, and chaining.
 Read and update content, create or remove elements, manage classes and styles, and measure layout.
 
 - [Chapter 014 - Read Content and Attributes](./chapters/014-read-content-and-attributes.md)
+- [Chapter 015 - Update Content and Attributes](./chapters/015-update-content-and-attributes.md)
 
 ## Safe, accessible interaction
 
