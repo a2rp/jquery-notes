@@ -59,6 +59,12 @@ Move through ancestors, descendants, siblings, and filtered selections.
 - [Chapter 024 - Move Between Siblings](./chapters/024-move-between-siblings.md)
 - [Chapter 025 - Filter Traversal Results](./chapters/025-filter-traversal-results.md)
 
+### Chapters 026-029 - AJAX and Compatibility
+
+Understand asynchronous requests, load fragments, submit data, and coexist with other JavaScript libraries.
+
+- [Chapter 026 - Understand AJAX Requests](./chapters/026-understand-ajax-requests.md)
+
 ## Safe, accessible interaction
 
 Prefer semantic HTML and keyboard-friendly behavior. Use `.text()` for untrusted text, bind values instead of building executable code, and test interactions with a keyboard as well as a pointer.
