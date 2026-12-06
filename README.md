@@ -76,6 +76,7 @@ Refine selections, combine APIs in examples, complete solved checks, and follow 
 - [Chapter 031 - Review Core jQuery Concepts](./chapters/031-review-core-jquery-concepts.md)
 - [Chapter 032 - Build Practical jQuery Examples](./chapters/032-build-practical-jquery-examples.md)
 - [Chapter 033 - Set Up a Browser-Based Practice Workspace](./chapters/033-set-up-a-browser-based-practice-workspace.md)
+- [Chapter 034 - Check Understanding with a Solved Quiz](./chapters/034-check-understanding-with-a-solved-quiz.md)
 
 ## Safe, accessible interaction
 
