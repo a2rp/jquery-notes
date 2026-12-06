@@ -66,6 +66,7 @@ Understand asynchronous requests, load fragments, submit data, and coexist with 
 - [Chapter 026 - Understand AJAX Requests](./chapters/026-understand-ajax-requests.md)
 - [Chapter 027 - Load Server Content](./chapters/027-load-server-content.md)
 - [Chapter 028 - Send GET and POST Requests](./chapters/028-send-get-and-post-requests.md)
+- [Chapter 029 - Avoid Dollar Sign Name Conflicts](./chapters/029-avoid-dollar-sign-name-conflicts.md)
 
 ## Safe, accessible interaction
 
