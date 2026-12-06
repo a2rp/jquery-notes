@@ -43,6 +43,7 @@ Read and update content, create or remove elements, manage classes and styles, a
 
 - [Chapter 014 - Read Content and Attributes](./chapters/014-read-content-and-attributes.md)
 - [Chapter 015 - Update Content and Attributes](./chapters/015-update-content-and-attributes.md)
+- [Chapter 016 - Add Elements to the Page](./chapters/016-add-elements-to-the-page.md)
 
 ## Safe, accessible interaction
 
