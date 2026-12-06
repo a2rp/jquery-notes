@@ -1,0 +1,29 @@
+# jQuery Notes
+
+A beginner-first, hands-on path for understanding jQuery and using it to select page elements, respond to events, update the DOM, create effects, traverse related elements, and send asynchronous requests. Each chapter uses original explanations, runnable snippets, solved exercises, and a coding challenge with its solution.
+
+**Course size:** 46 planned chapters across 8 learning sections. Chapters are being added in order; every completed chapter includes its solved practice and is pushed separately.
+
+## How to use these notes
+
+1. Work through the chapters in order and type the examples yourself.
+2. Start with a small HTML page and keep its JavaScript in a separate file when possible.
+3. Predict what each snippet will do before running it.
+4. Try each exercise first, then compare your result with the included solution.
+5. Use the chapter coding challenge to combine the ideas into a small feature.
+
+## Course map and chapters
+
+### Chapters 001-006 - Foundations, Selectors, and Events
+
+Understand jQuery's role, include it in a page, and select elements and respond to user actions.
+
+- [Chapter 001 - See the jQuery Learning Roadmap](./chapters/001-see-the-jquery-learning-roadmap.md)
+
+## Safe, accessible interaction
+
+Prefer semantic HTML and keyboard-friendly behavior. Use `.text()` for untrusted text, bind values instead of building executable code, and test interactions with a keyboard as well as a pointer.
+
+## License
+
+This repository is distributed under the [MIT License](./LICENSE).
