@@ -57,6 +57,7 @@ Move through ancestors, descendants, siblings, and filtered selections.
 - [Chapter 022 - Find Ancestor Elements](./chapters/022-find-ancestor-elements.md)
 - [Chapter 023 - Find Descendant Elements](./chapters/023-find-descendant-elements.md)
 - [Chapter 024 - Move Between Siblings](./chapters/024-move-between-siblings.md)
+- [Chapter 025 - Filter Traversal Results](./chapters/025-filter-traversal-results.md)
 
 ## Safe, accessible interaction
 
