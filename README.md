@@ -2,7 +2,7 @@
 
 A beginner-first, hands-on path for understanding jQuery and using it to select page elements, respond to events, update the DOM, create effects, traverse related elements, and send asynchronous requests. Each chapter uses original explanations, runnable snippets, solved exercises, and a coding challenge with its solution.
 
-**Course size:** 50 numbered chapters across 9 learning sections. The complete sequence is available below, with original explanations, runnable examples, solved practice, and quick-reference guides.
+**Course size:** 51 numbered chapters across 9 learning sections. The complete sequence is available below, with original explanations, runnable examples, solved practice, and quick-reference guides.
 
 ## How to use these notes
 
@@ -103,6 +103,7 @@ Build stronger working knowledge of selectors, events, effects, DOM operations, 
 - [Chapter 048 - Handle Events with Confidence](./chapters/048-handle-events-with-confidence.md)
 - [Chapter 049 - Control Effects and Animation Queues](./chapters/049-control-effects-and-animation-queues.md)
 - [Chapter 050 - Complete DOM Insertion and Replacement](./chapters/050-complete-dom-insertion-and-replacement.md)
+- [Chapter 051 - Store and Read Element Data](./chapters/051-store-and-read-element-data.md)
 
 ## Safe, accessible interaction
 
