@@ -45,6 +45,7 @@ Read and update content, create or remove elements, manage classes and styles, a
 - [Chapter 015 - Update Content and Attributes](./chapters/015-update-content-and-attributes.md)
 - [Chapter 016 - Add Elements to the Page](./chapters/016-add-elements-to-the-page.md)
 - [Chapter 017 - Remove and Empty Elements](./chapters/017-remove-and-empty-elements.md)
+- [Chapter 018 - Toggle CSS Classes](./chapters/018-toggle-css-classes.md)
 
 ## Safe, accessible interaction
 
