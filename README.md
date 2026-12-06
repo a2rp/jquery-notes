@@ -47,6 +47,7 @@ Read and update content, create or remove elements, manage classes and styles, a
 - [Chapter 017 - Remove and Empty Elements](./chapters/017-remove-and-empty-elements.md)
 - [Chapter 018 - Toggle CSS Classes](./chapters/018-toggle-css-classes.md)
 - [Chapter 019 - Read and Change CSS Styles](./chapters/019-read-and-change-css-styles.md)
+- [Chapter 020 - Measure Element Dimensions](./chapters/020-measure-element-dimensions.md)
 
 ## Safe, accessible interaction
 
