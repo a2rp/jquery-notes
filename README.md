@@ -37,6 +37,12 @@ Control visibility, fades, slides, animation queues, callbacks, and chaining.
 - [Chapter 012 - Run Code After Effects with Callbacks](./chapters/012-run-code-after-effects-with-callbacks.md)
 - [Chapter 013 - Chain jQuery Methods](./chapters/013-chain-jquery-methods.md)
 
+### Chapters 014-020 - DOM and CSS
+
+Read and update content, create or remove elements, manage classes and styles, and measure layout.
+
+- [Chapter 014 - Read Content and Attributes](./chapters/014-read-content-and-attributes.md)
+
 ## Safe, accessible interaction
 
 Prefer semantic HTML and keyboard-friendly behavior. Use `.text()` for untrusted text, bind values instead of building executable code, and test interactions with a keyboard as well as a pointer.
