@@ -68,6 +68,12 @@ Understand asynchronous requests, load fragments, submit data, and coexist with 
 - [Chapter 028 - Send GET and POST Requests](./chapters/028-send-get-and-post-requests.md)
 - [Chapter 029 - Avoid Dollar Sign Name Conflicts](./chapters/029-avoid-dollar-sign-name-conflicts.md)
 
+### Chapters 030-037 - Practice and Review
+
+Refine selections, combine APIs in examples, complete solved checks, and follow a study path.
+
+- [Chapter 030 - Filter and Refine Selections](./chapters/030-filter-and-refine-selections.md)
+
 ## Safe, accessible interaction
 
 Prefer semantic HTML and keyboard-friendly behavior. Use `.text()` for untrusted text, bind values instead of building executable code, and test interactions with a keyboard as well as a pointer.
