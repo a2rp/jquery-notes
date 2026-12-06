@@ -64,6 +64,7 @@ Move through ancestors, descendants, siblings, and filtered selections.
 Understand asynchronous requests, load fragments, submit data, and coexist with other JavaScript libraries.
 
 - [Chapter 026 - Understand AJAX Requests](./chapters/026-understand-ajax-requests.md)
+- [Chapter 027 - Load Server Content](./chapters/027-load-server-content.md)
 
 ## Safe, accessible interaction
 
