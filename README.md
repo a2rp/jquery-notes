@@ -54,6 +54,7 @@ Read and update content, create or remove elements, manage classes and styles, a
 Move through ancestors, descendants, siblings, and filtered selections.
 
 - [Chapter 021 - Traverse the DOM Tree](./chapters/021-traverse-the-dom-tree.md)
+- [Chapter 022 - Find Ancestor Elements](./chapters/022-find-ancestor-elements.md)
 
 ## Safe, accessible interaction
 
