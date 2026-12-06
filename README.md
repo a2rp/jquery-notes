@@ -2,7 +2,7 @@
 
 A beginner-first, hands-on path for understanding jQuery and using it to select page elements, respond to events, update the DOM, create effects, traverse related elements, and send asynchronous requests. Each chapter uses original explanations, runnable snippets, solved exercises, and a coding challenge with its solution.
 
-**Course size:** 47 numbered chapters across 9 learning sections. The complete sequence is available below, with original explanations, runnable examples, solved practice, and quick-reference guides.
+**Course size:** 48 numbered chapters across 9 learning sections. The complete sequence is available below, with original explanations, runnable examples, solved practice, and quick-reference guides.
 
 ## How to use these notes
 
@@ -100,6 +100,7 @@ Quickly find selector, event, effect, DOM, traversal, AJAX, utility, attribute, 
 Build stronger working knowledge of selectors, events, effects, DOM operations, data, forms, asynchronous requests, layout, utilities, setup, and plugins.
 
 - [Chapter 047 - Build Precise jQuery Selectors](./chapters/047-build-precise-jquery-selectors.md)
+- [Chapter 048 - Handle Events with Confidence](./chapters/048-handle-events-with-confidence.md)
 
 ## Safe, accessible interaction
 
