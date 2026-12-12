@@ -79,3 +79,7 @@ $("#cart").on("click", ".remove-item", function () {
 - Narrow broad selections and verify the result before applying a destructive action.
 
 | [Previous: Chapter 021 - Traverse the DOM Tree](./021-traverse-the-dom-tree.md) | [Course home](../README.md) | [Next: Chapter 023 - Find Descendant Elements](./023-find-descendant-elements.md) |
+
+## References
+
+- [jQuery parents](https://api.jquery.com/parents/)

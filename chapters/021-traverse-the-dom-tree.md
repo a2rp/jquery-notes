@@ -81,3 +81,7 @@ $("#form").on("input", "input", function () {
 - Narrow broad selections and verify the result before applying a destructive action.
 
 | [Previous: Chapter 020 - Measure Element Dimensions](./020-measure-element-dimensions.md) | [Course home](../README.md) | [Next: Chapter 022 - Find Ancestor Elements](./022-find-ancestor-elements.md) |
+
+## References
+
+- [jQuery traversing](https://api.jquery.com/category/traversing/)

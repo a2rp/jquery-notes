@@ -81,3 +81,7 @@ $("#clear-results").on("click", function () {
 - Prefer safe text insertion and reusable CSS classes over raw markup or scattered inline styles.
 
 | [Previous: Chapter 016 - Add Elements to the Page](./016-add-elements-to-the-page.md) | [Course home](../README.md) | [Next: Chapter 018 - Toggle CSS Classes](./018-toggle-css-classes.md) |
+
+## References
+
+- [jQuery DOM removal methods](https://api.jquery.com/category/manipulation/dom-removal/)

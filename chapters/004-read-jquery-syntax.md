@@ -160,3 +160,7 @@ Using `.text()` keeps the values as text. For a production form, validate that r
 - Chain only methods that return the jQuery collection.
 
 | Previous: [Chapter 003 - Set Up a jQuery Page](./003-set-up-a-jquery-page.md) | [Course home](../README.md) | Next: [Chapter 005 - Select Page Elements](./005-select-page-elements.md) |
+
+## References
+
+- [jQuery API documentation](https://api.jquery.com/)

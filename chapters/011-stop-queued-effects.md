@@ -77,3 +77,7 @@ $("#panel-toggle").on("click", function () {
 - Test quick repeated actions and keyboard use, not only the ideal click sequence.
 
 | [Previous: Chapter 010 - Animate Elements Safely](./010-animate-elements-safely.md) | [Course home](../README.md) | [Next: Chapter 012 - Run Code After Effects with Callbacks](./012-run-code-after-effects-with-callbacks.md) |
+
+## References
+
+- [jQuery stop](https://api.jquery.com/stop/)

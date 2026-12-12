@@ -161,3 +161,7 @@ $tasks.each(function (index) {
 - `this` inside a handler is a DOM element; use `$(this)` to call jQuery methods on it.
 
 | Previous: [Chapter 001 - See the jQuery Learning Roadmap](./001-see-the-jquery-learning-roadmap.md) | [Course home](../README.md) | Next: [Chapter 003 - Set Up a jQuery Page](./003-set-up-a-jquery-page.md) |
+
+## References
+
+- [jQuery Learning Center: About](https://learn.jquery.com/about-jquery/)

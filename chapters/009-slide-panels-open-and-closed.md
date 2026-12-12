@@ -87,3 +87,7 @@ $("#faq-button").on("click", function () {
 - Test quick repeated actions and keyboard use, not only the ideal click sequence.
 
 | [Previous: Chapter 008 - Fade Elements Smoothly](./008-fade-elements-smoothly.md) | [Course home](../README.md) | [Next: Chapter 010 - Animate Elements Safely](./010-animate-elements-safely.md) |
+
+## References
+
+- [jQuery sliding effects](https://api.jquery.com/category/effects/sliding/)

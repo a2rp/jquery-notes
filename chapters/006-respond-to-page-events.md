@@ -193,3 +193,7 @@ Creating elements and setting text separately avoids treating the task name as H
 - Prefer semantic, keyboard-operable controls and handle user input as text.
 
 | Previous: [Chapter 005 - Select Page Elements](./005-select-page-elements.md) | [Course home](../README.md) | Next: [Chapter 007 - Show and Hide Content](./007-show-and-hide-content.md) |
+
+## References
+
+- [jQuery event methods](https://api.jquery.com/category/events/)

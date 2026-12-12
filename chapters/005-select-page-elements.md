@@ -160,3 +160,7 @@ console.log("Account buttons:", $accountActions.length);
 - Use `.length` and browser inspection to debug unexpected matches.
 
 | Previous: [Chapter 004 - Read jQuery Syntax](./004-read-jquery-syntax.md) | [Course home](../README.md) | Next: [Chapter 006 - Respond to Page Events](./006-respond-to-page-events.md) |
+
+## References
+
+- [jQuery selectors](https://api.jquery.com/category/selectors/)

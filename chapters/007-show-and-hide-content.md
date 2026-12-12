@@ -88,3 +88,7 @@ $("#answer-toggle").on("click", function () {
 - Test quick repeated actions and keyboard use, not only the ideal click sequence.
 
 | [Previous: Chapter 006 - Respond to Page Events](./006-respond-to-page-events.md) | [Course home](../README.md) | [Next: Chapter 008 - Fade Elements Smoothly](./008-fade-elements-smoothly.md) |
+
+## References
+
+- [jQuery show and hide](https://api.jquery.com/category/effects/basics/)

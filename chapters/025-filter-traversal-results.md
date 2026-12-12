@@ -80,3 +80,7 @@ $incomplete.first().addClass("next-up");
 - Narrow broad selections and verify the result before applying a destructive action.
 
 | [Previous: Chapter 024 - Move Between Siblings](./024-move-between-siblings.md) | [Course home](../README.md) | [Next: Chapter 026 - Understand AJAX Requests](./026-understand-ajax-requests.md) |
+
+## References
+
+- [jQuery filter](https://api.jquery.com/filter/)

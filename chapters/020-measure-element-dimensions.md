@@ -87,3 +87,7 @@ updateDimensions();
 - Prefer safe text insertion and reusable CSS classes over raw markup or scattered inline styles.
 
 | [Previous: Chapter 019 - Read and Change CSS Styles](./019-read-and-change-css-styles.md) | [Course home](../README.md) | [Next: Chapter 021 - Traverse the DOM Tree](./021-traverse-the-dom-tree.md) |
+
+## References
+
+- [jQuery dimensions](https://api.jquery.com/category/dimensions/)

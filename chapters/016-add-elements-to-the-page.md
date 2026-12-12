@@ -87,3 +87,7 @@ $("#add-task").on("click", function () {
 - Prefer safe text insertion and reusable CSS classes over raw markup or scattered inline styles.
 
 | [Previous: Chapter 015 - Update Content and Attributes](./015-update-content-and-attributes.md) | [Course home](../README.md) | [Next: Chapter 017 - Remove and Empty Elements](./017-remove-and-empty-elements.md) |
+
+## References
+
+- [jQuery DOM insertion methods](https://api.jquery.com/category/manipulation/dom-insertion-inside/)

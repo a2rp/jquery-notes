@@ -163,3 +163,7 @@ $(function () {
 - Inspect console and network errors before changing working code at random.
 
 | Previous: [Chapter 002 - Understand jQuery and Its Role](./002-understand-jquery-and-its-role.md) | [Course home](../README.md) | Next: [Chapter 004 - Read jQuery Syntax](./004-read-jquery-syntax.md) |
+
+## References
+
+- [jQuery Learning Center: Getting Started](https://learn.jquery.com/about-jquery/how-jquery-works/)

@@ -85,3 +85,7 @@ $("#profile-form").on("submit", function (event) {
 - Prefer safe text insertion and reusable CSS classes over raw markup or scattered inline styles.
 
 | [Previous: Chapter 014 - Read Content and Attributes](./014-read-content-and-attributes.md) | [Course home](../README.md) | [Next: Chapter 016 - Add Elements to the Page](./016-add-elements-to-the-page.md) |
+
+## References
+
+- [jQuery manipulation methods](https://api.jquery.com/category/manipulation/)

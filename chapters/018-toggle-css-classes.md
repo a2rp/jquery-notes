@@ -81,3 +81,7 @@ $(".choice").on("click", function () {
 - Prefer safe text insertion and reusable CSS classes over raw markup or scattered inline styles.
 
 | [Previous: Chapter 017 - Remove and Empty Elements](./017-remove-and-empty-elements.md) | [Course home](../README.md) | [Next: Chapter 019 - Read and Change CSS Styles](./019-read-and-change-css-styles.md) |
+
+## References
+
+- [jQuery addClass and removeClass](https://api.jquery.com/category/manipulation/class-attribute/)

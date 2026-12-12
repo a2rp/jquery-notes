@@ -82,3 +82,7 @@ $("#save").on("click", function () {
 - Test quick repeated actions and keyboard use, not only the ideal click sequence.
 
 | [Previous: Chapter 007 - Show and Hide Content](./007-show-and-hide-content.md) | [Course home](../README.md) | [Next: Chapter 009 - Slide Panels Open and Closed](./009-slide-panels-open-and-closed.md) |
+
+## References
+
+- [jQuery fading effects](https://api.jquery.com/category/effects/fading/)

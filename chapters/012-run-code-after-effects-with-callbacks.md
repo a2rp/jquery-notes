@@ -85,3 +85,7 @@ $("#temporary-message").fadeOut(250, function () {
 - Test quick repeated actions and keyboard use, not only the ideal click sequence.
 
 | [Previous: Chapter 011 - Stop Queued Effects](./011-stop-queued-effects.md) | [Course home](../README.md) | [Next: Chapter 013 - Chain jQuery Methods](./013-chain-jquery-methods.md) |
+
+## References
+
+- [jQuery effects](https://api.jquery.com/category/effects/)

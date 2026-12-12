@@ -82,3 +82,7 @@ $("#summary").text((name || "Guest") + " | accepted: " + accepted + " | link: " 
 - Prefer safe text insertion and reusable CSS classes over raw markup or scattered inline styles.
 
 | [Previous: Chapter 013 - Chain jQuery Methods](./013-chain-jquery-methods.md) | [Course home](../README.md) | [Next: Chapter 015 - Update Content and Attributes](./015-update-content-and-attributes.md) |
+
+## References
+
+- [jQuery manipulation methods](https://api.jquery.com/category/manipulation/)

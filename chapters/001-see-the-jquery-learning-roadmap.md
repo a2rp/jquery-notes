@@ -154,3 +154,7 @@ Create a textarea and a button. When clicked, show the number of characters curr
 - Native JavaScript provides alternatives; choose a dependency based on the project.
 
 | [Course home](../README.md) | Next: [Chapter 002 - Understand jQuery and Its Role](./002-understand-jquery-and-its-role.md) |
+
+## References
+
+- [jQuery Learning Center](https://learn.jquery.com/)

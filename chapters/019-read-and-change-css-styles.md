@@ -82,3 +82,7 @@ $("#progress-label").text("Progress: " + score + "%");
 - Prefer safe text insertion and reusable CSS classes over raw markup or scattered inline styles.
 
 | [Previous: Chapter 018 - Toggle CSS Classes](./018-toggle-css-classes.md) | [Course home](../README.md) | [Next: Chapter 020 - Measure Element Dimensions](./020-measure-element-dimensions.md) |
+
+## References
+
+- [jQuery css](https://api.jquery.com/css/)

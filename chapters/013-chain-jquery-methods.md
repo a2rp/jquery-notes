@@ -84,3 +84,7 @@ $("#result")
 - Test quick repeated actions and keyboard use, not only the ideal click sequence.
 
 | [Previous: Chapter 012 - Run Code After Effects with Callbacks](./012-run-code-after-effects-with-callbacks.md) | [Course home](../README.md) | [Next: Chapter 014 - Read Content and Attributes](./014-read-content-and-attributes.md) |
+
+## References
+
+- [jQuery API documentation](https://api.jquery.com/)

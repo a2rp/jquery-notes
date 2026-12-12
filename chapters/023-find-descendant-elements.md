@@ -76,3 +76,7 @@ $(".panel").has("input[type='checkbox']:checked").addClass("has-selection");
 - Narrow broad selections and verify the result before applying a destructive action.
 
 | [Previous: Chapter 022 - Find Ancestor Elements](./022-find-ancestor-elements.md) | [Course home](../README.md) | [Next: Chapter 024 - Move Between Siblings](./024-move-between-siblings.md) |
+
+## References
+
+- [jQuery find](https://api.jquery.com/find/)

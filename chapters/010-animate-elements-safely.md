@@ -87,3 +87,7 @@ $("#move-box").on("click", function () {
 - Test quick repeated actions and keyboard use, not only the ideal click sequence.
 
 | [Previous: Chapter 009 - Slide Panels Open and Closed](./009-slide-panels-open-and-closed.md) | [Course home](../README.md) | [Next: Chapter 011 - Stop Queued Effects](./011-stop-queued-effects.md) |
+
+## References
+
+- [jQuery animate](https://api.jquery.com/animate/)

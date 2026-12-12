@@ -83,3 +83,7 @@ $("#tabs").on("click", ".tab", function () {
 - Narrow broad selections and verify the result before applying a destructive action.
 
 | [Previous: Chapter 023 - Find Descendant Elements](./023-find-descendant-elements.md) | [Course home](../README.md) | [Next: Chapter 025 - Filter Traversal Results](./025-filter-traversal-results.md) |
+
+## References
+
+- [jQuery siblings](https://api.jquery.com/category/traversing/tree-traversal/)
