@@ -85,3 +85,7 @@ Day 7: Review, solve the challenge again, and explain each method aloud.
 - Use the solved material to verify your reasoning, not to skip the attempt.
 
 | [Previous: Chapter 035 - Practice jQuery with Solved Exercises](./035-practice-jquery-with-solved-exercises.md) | [Course home](../README.md) | [Next: Chapter 037 - Plan a Consistent jQuery Study Routine](./037-plan-a-consistent-jquery-study-routine.md) |
+
+## References
+
+- [jQuery Learning Center](https://learn.jquery.com/)

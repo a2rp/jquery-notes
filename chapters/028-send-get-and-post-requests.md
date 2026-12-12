@@ -98,3 +98,7 @@ $("#feedback-form").on("submit", function (event) {
 - Treat server data and user input as data, not trusted markup.
 
 | [Previous: Chapter 027 - Load Server Content](./027-load-server-content.md) | [Course home](../README.md) | [Next: Chapter 029 - Avoid Dollar Sign Name Conflicts](./029-avoid-dollar-sign-name-conflicts.md) |
+
+## References
+
+- [jQuery get and post](https://api.jquery.com/category/ajax/shorthand-methods/)

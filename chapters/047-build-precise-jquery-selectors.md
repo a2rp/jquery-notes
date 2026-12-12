@@ -183,3 +183,7 @@ $("#filter").on("input", function () {
 - Scope queries and escape dynamic selector fragments.
 
 | [Previous: Chapter 046 - Attributes and Properties Quick Reference](./046-attributes-and-properties-quick-reference.md) | [Course home](../README.md) | [Next: Chapter 048 - Handle Events with Confidence](./048-handle-events-with-confidence.md) |
+
+## References
+
+- [jQuery selectors](https://api.jquery.com/category/selectors/)

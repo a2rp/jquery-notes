@@ -79,3 +79,7 @@ $("#items").append($row);
 - Test assumptions with a small example before reusing a pattern.
 
 | [Previous: Chapter 041 - Effects Methods Quick Reference](./041-effects-methods-quick-reference.md) | [Course home](../README.md) | [Next: Chapter 043 - Traversal Methods Quick Reference](./043-traversal-methods-quick-reference.md) |
+
+## References
+
+- [jQuery manipulation](https://api.jquery.com/category/manipulation/)

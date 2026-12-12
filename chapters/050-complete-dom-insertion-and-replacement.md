@@ -167,3 +167,7 @@ $("#card-list").on("click", ".remove-card", function () {
 - Use `.text()` for dynamic plain text and keep generated structures semantic.
 
 | [Previous: Chapter 049 - Control Effects and Animation Queues](./049-control-effects-and-animation-queues.md) | [Course home](../README.md) | [Next: Chapter 051 - Store and Read Element Data](./051-store-and-read-element-data.md) |
+
+## References
+
+- [jQuery DOM insertion](https://api.jquery.com/category/manipulation/dom-insertion-inside/)

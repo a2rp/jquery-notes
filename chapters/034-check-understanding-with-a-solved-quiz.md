@@ -96,3 +96,7 @@ Use .text() so the title remains text instead of being parsed as markup.
 - Use the solved material to verify your reasoning, not to skip the attempt.
 
 | [Previous: Chapter 033 - Set Up a Browser-Based Practice Workspace](./033-set-up-a-browser-based-practice-workspace.md) | [Course home](../README.md) | [Next: Chapter 035 - Practice jQuery with Solved Exercises](./035-practice-jquery-with-solved-exercises.md) |
+
+## References
+
+- [jQuery API documentation](https://api.jquery.com/)

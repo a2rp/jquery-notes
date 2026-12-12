@@ -76,3 +76,7 @@ $("#accordion-button").on("click", function () {
 - Test assumptions with a small example before reusing a pattern.
 
 | [Previous: Chapter 040 - Event Methods Quick Reference](./040-event-methods-quick-reference.md) | [Course home](../README.md) | [Next: Chapter 042 - HTML and DOM Methods Quick Reference](./042-html-and-dom-methods-quick-reference.md) |
+
+## References
+
+- [jQuery effects](https://api.jquery.com/category/effects/)

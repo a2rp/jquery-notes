@@ -195,3 +195,7 @@ $("#details-list").on("click", ".details-toggle", function () {
 - Prefer updating component state and calling functions directly when no real event needs to be simulated.
 
 | [Previous: Chapter 047 - Build Precise jQuery Selectors](./047-build-precise-jquery-selectors.md) | [Course home](../README.md) | [Next: Chapter 049 - Control Effects and Animation Queues](./049-control-effects-and-animation-queues.md) |
+
+## References
+
+- [jQuery events](https://api.jquery.com/category/events/)

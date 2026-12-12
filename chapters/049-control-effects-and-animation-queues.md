@@ -172,3 +172,7 @@ $("#show-notice").on("click", function () {
 - Keep interface state explicit and respect reduced-motion preferences.
 
 | [Previous: Chapter 048 - Handle Events with Confidence](./048-handle-events-with-confidence.md) | [Course home](../README.md) | [Next: Chapter 050 - Complete DOM Insertion and Replacement](./050-complete-dom-insertion-and-replacement.md) |
+
+## References
+
+- [jQuery effects](https://api.jquery.com/category/effects/)

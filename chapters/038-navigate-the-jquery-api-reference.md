@@ -76,3 +76,7 @@ Return: getter returns text; setter returns the jQuery collection for chaining.
 - Test assumptions with a small example before reusing a pattern.
 
 | [Previous: Chapter 037 - Plan a Consistent jQuery Study Routine](./037-plan-a-consistent-jquery-study-routine.md) | [Course home](../README.md) | [Next: Chapter 039 - Selector Methods Quick Reference](./039-selector-methods-quick-reference.md) |
+
+## References
+
+- [jQuery API documentation](https://api.jquery.com/)

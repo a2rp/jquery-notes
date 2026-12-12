@@ -100,3 +100,7 @@ $.ajax({ url: "/api/tasks", dataType: "json" })
 - Treat server data and user input as data, not trusted markup.
 
 | [Previous: Chapter 025 - Filter Traversal Results](./025-filter-traversal-results.md) | [Course home](../README.md) | [Next: Chapter 027 - Load Server Content](./027-load-server-content.md) |
+
+## References
+
+- [jQuery Ajax](https://api.jquery.com/category/ajax/)

@@ -76,3 +76,7 @@ $("#cards").on("click", ".edit", function () {
 - Test assumptions with a small example before reusing a pattern.
 
 | [Previous: Chapter 042 - HTML and DOM Methods Quick Reference](./042-html-and-dom-methods-quick-reference.md) | [Course home](../README.md) | [Next: Chapter 044 - AJAX Methods Quick Reference](./044-ajax-methods-quick-reference.md) |
+
+## References
+
+- [jQuery traversing](https://api.jquery.com/category/traversing/)

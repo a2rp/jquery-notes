@@ -161,3 +161,7 @@ $.getJSON("/api/items")
 - Use the solved material to verify your reasoning, not to skip the attempt.
 
 | [Previous: Chapter 034 - Check Understanding with a Solved Quiz](./034-check-understanding-with-a-solved-quiz.md) | [Course home](../README.md) | [Next: Chapter 036 - Follow a jQuery Learning Syllabus](./036-follow-a-jquery-learning-syllabus.md) |
+
+## References
+
+- [jQuery Learning Center](https://learn.jquery.com/)

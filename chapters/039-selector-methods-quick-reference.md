@@ -75,3 +75,7 @@ $("#item-count").text($enabledItems.length);
 - Test assumptions with a small example before reusing a pattern.
 
 | [Previous: Chapter 038 - Navigate the jQuery API Reference](./038-navigate-the-jquery-api-reference.md) | [Course home](../README.md) | [Next: Chapter 040 - Event Methods Quick Reference](./040-event-methods-quick-reference.md) |
+
+## References
+
+- [jQuery selectors](https://api.jquery.com/category/selectors/)

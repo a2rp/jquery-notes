@@ -96,3 +96,7 @@ $("#search").on("input", function () {
 - Use the solved material to verify your reasoning, not to skip the attempt.
 
 | [Previous: Chapter 031 - Review Core jQuery Concepts](./031-review-core-jquery-concepts.md) | [Course home](../README.md) | [Next: Chapter 033 - Set Up a Browser-Based Practice Workspace](./033-set-up-a-browser-based-practice-workspace.md) |
+
+## References
+
+- [jQuery Learning Center](https://learn.jquery.com/)

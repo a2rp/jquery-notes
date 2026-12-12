@@ -76,3 +76,7 @@ $("#submit").attr("aria-describedby", "submit-help");
 - Test assumptions with a small example before reusing a pattern.
 
 | [Previous: Chapter 045 - Utility Methods Quick Reference](./045-utility-methods-quick-reference.md) | [Course home](../README.md) | [Course home](../README.md) |
+
+## References
+
+- [jQuery attributes](https://api.jquery.com/category/attributes/)

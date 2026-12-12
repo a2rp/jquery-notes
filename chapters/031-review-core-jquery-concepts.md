@@ -84,3 +84,7 @@ $("#name").on("input", function () {
 - Use the solved material to verify your reasoning, not to skip the attempt.
 
 | [Previous: Chapter 030 - Filter and Refine Selections](./030-filter-and-refine-selections.md) | [Course home](../README.md) | [Next: Chapter 032 - Build Practical jQuery Examples](./032-build-practical-jquery-examples.md) |
+
+## References
+
+- [jQuery Learning Center](https://learn.jquery.com/)

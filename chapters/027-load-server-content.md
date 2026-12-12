@@ -88,3 +88,7 @@ $("#load-details").on("click", function () {
 - Treat server data and user input as data, not trusted markup.
 
 | [Previous: Chapter 026 - Understand AJAX Requests](./026-understand-ajax-requests.md) | [Course home](../README.md) | [Next: Chapter 028 - Send GET and POST Requests](./028-send-get-and-post-requests.md) |
+
+## References
+
+- [jQuery load](https://api.jquery.com/load/)

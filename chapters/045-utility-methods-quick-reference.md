@@ -77,3 +77,7 @@ const settings = $.extend({}, defaults, userSettings);
 - Test assumptions with a small example before reusing a pattern.
 
 | [Previous: Chapter 044 - AJAX Methods Quick Reference](./044-ajax-methods-quick-reference.md) | [Course home](../README.md) | [Next: Chapter 046 - Attributes and Properties Quick Reference](./046-attributes-and-properties-quick-reference.md) |
+
+## References
+
+- [jQuery utilities](https://api.jquery.com/category/miscellaneous/)

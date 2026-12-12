@@ -80,3 +80,7 @@ $("#rows").off(".rowActions");
 - Test assumptions with a small example before reusing a pattern.
 
 | [Previous: Chapter 039 - Selector Methods Quick Reference](./039-selector-methods-quick-reference.md) | [Course home](../README.md) | [Next: Chapter 041 - Effects Methods Quick Reference](./041-effects-methods-quick-reference.md) |
+
+## References
+
+- [jQuery events](https://api.jquery.com/category/events/)

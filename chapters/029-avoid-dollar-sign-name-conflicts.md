@@ -83,3 +83,7 @@ jQuery(function ($) {
 - Treat server data and user input as data, not trusted markup.
 
 | [Previous: Chapter 028 - Send GET and POST Requests](./028-send-get-and-post-requests.md) | [Course home](../README.md) | [Next: Chapter 030 - Filter and Refine Selections](./030-filter-and-refine-selections.md) |
+
+## References
+
+- [jQuery noConflict](https://api.jquery.com/jQuery.noConflict/)

@@ -83,3 +83,7 @@ challenge from memory. Keep a daily log of predictions, results, and next steps.
 - Use the solved material to verify your reasoning, not to skip the attempt.
 
 | [Previous: Chapter 036 - Follow a jQuery Learning Syllabus](./036-follow-a-jquery-learning-syllabus.md) | [Course home](../README.md) | [Next: Chapter 038 - Navigate the jQuery API Reference](./038-navigate-the-jquery-api-reference.md) |
+
+## References
+
+- [jQuery Learning Center](https://learn.jquery.com/)

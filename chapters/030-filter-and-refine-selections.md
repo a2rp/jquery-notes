@@ -80,3 +80,7 @@ $visible.addClass("visible-message");
 - Use the solved material to verify your reasoning, not to skip the attempt.
 
 | [Previous: Chapter 029 - Avoid Dollar Sign Name Conflicts](./029-avoid-dollar-sign-name-conflicts.md) | [Course home](../README.md) | [Next: Chapter 031 - Review Core jQuery Concepts](./031-review-core-jquery-concepts.md) |
+
+## References
+
+- [jQuery filter](https://api.jquery.com/filter/)

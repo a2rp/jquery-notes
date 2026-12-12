@@ -92,3 +92,7 @@ $.getJSON("/api/entries")
 - Test assumptions with a small example before reusing a pattern.
 
 | [Previous: Chapter 043 - Traversal Methods Quick Reference](./043-traversal-methods-quick-reference.md) | [Course home](../README.md) | [Next: Chapter 045 - Utility Methods Quick Reference](./045-utility-methods-quick-reference.md) |
+
+## References
+
+- [jQuery Ajax](https://api.jquery.com/category/ajax/)

@@ -91,3 +91,7 @@ $("#run").on("click", function () {
 - Use the solved material to verify your reasoning, not to skip the attempt.
 
 | [Previous: Chapter 032 - Build Practical jQuery Examples](./032-build-practical-jquery-examples.md) | [Course home](../README.md) | [Next: Chapter 034 - Check Understanding with a Solved Quiz](./034-check-understanding-with-a-solved-quiz.md) |
+
+## References
+
+- [jQuery getting started](https://learn.jquery.com/about-jquery/how-jquery-works/)
