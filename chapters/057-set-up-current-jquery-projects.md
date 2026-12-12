@@ -146,3 +146,7 @@ console.log(requiredChecks);
 - Treat major upgrades as compatibility work and verify application behavior.
 
 | [Previous: Chapter 056 - Use jQuery Utilities and Collections](./056-use-jquery-utilities-and-collections.md) | [Course home](../README.md) | [Next: Chapter 058 - Build and Test a Small jQuery Plugin](./058-build-and-test-a-small-jquery-plugin.md) |
+
+## References
+
+- [jQuery download](https://jquery.com/download/)

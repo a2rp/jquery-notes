@@ -171,3 +171,7 @@ $("#announcement-list").on("click", ".dismiss", function () {
 - Remove runtime data and markup attributes with their corresponding separate methods.
 
 | [Previous: Chapter 050 - Complete DOM Insertion and Replacement](./050-complete-dom-insertion-and-replacement.md) | [Course home](../README.md) | [Next: Chapter 052 - Work with Forms and Serialized Data](./052-work-with-forms-and-serialized-data.md) |
+
+## References
+
+- [jQuery data](https://api.jquery.com/data/)

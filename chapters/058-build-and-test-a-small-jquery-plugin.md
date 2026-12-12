@@ -197,3 +197,7 @@ $buttons.remove();
 - Namespace plugin events and provide cleanup when the plugin owns handlers.
 
 | [Previous: Chapter 057 - Set Up Current jQuery Projects](./057-set-up-current-jquery-projects.md) | [Course home](../README.md) | [Course home](../README.md) |
+
+## References
+
+- [jQuery plugin authoring](https://learn.jquery.com/plugins/basic-plugin-creation/)

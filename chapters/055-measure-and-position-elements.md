@@ -156,3 +156,7 @@ $("#back-to-top").on("click", function () {
 - Measure after layout is ready and keep responsive behavior in mind.
 
 | [Previous: Chapter 054 - Coordinate Asynchronous Work](./054-coordinate-asynchronous-work.md) | [Course home](../README.md) | [Next: Chapter 056 - Use jQuery Utilities and Collections](./056-use-jquery-utilities-and-collections.md) |
+
+## References
+
+- [jQuery dimensions](https://api.jquery.com/category/dimensions/)

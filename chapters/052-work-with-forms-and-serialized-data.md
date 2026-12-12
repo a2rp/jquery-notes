@@ -196,3 +196,7 @@ $("#feedback-form").on("submit", function (event) {
 - Use `FormData` for file uploads and always validate submitted data on the server.
 
 | [Previous: Chapter 051 - Store and Read Element Data](./051-store-and-read-element-data.md) | [Course home](../README.md) | [Next: Chapter 053 - Configure and Diagnose AJAX Requests](./053-configure-and-diagnose-ajax-requests.md) |
+
+## References
+
+- [jQuery serialize](https://api.jquery.com/serialize/)

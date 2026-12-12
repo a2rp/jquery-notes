@@ -189,3 +189,7 @@ $.when(
 - Prefer native Promise patterns for new code when they simplify the application, and verify library build contents.
 
 | [Previous: Chapter 053 - Configure and Diagnose AJAX Requests](./053-configure-and-diagnose-ajax-requests.md) | [Course home](../README.md) | [Next: Chapter 055 - Measure and Position Elements](./055-measure-and-position-elements.md) |
+
+## References
+
+- [jQuery Deferred objects](https://api.jquery.com/category/deferred-object/)

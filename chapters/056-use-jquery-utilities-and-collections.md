@@ -168,3 +168,7 @@ $("#task-summary").text(
 - Prefer whichever native or jQuery method makes the operation easiest to understand.
 
 | [Previous: Chapter 055 - Measure and Position Elements](./055-measure-and-position-elements.md) | [Course home](../README.md) | [Next: Chapter 057 - Set Up Current jQuery Projects](./057-set-up-current-jquery-projects.md) |
+
+## References
+
+- [jQuery utilities](https://api.jquery.com/category/miscellaneous/)

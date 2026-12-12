@@ -228,3 +228,7 @@ $("#load-tasks").on("click", function () {
 - Diagnose failures from the actual request and response; enforce security on the server.
 
 | [Previous: Chapter 052 - Work with Forms and Serialized Data](./052-work-with-forms-and-serialized-data.md) | [Course home](../README.md) | [Next: Chapter 054 - Coordinate Asynchronous Work](./054-coordinate-asynchronous-work.md) |
+
+## References
+
+- [jQuery Ajax](https://api.jquery.com/category/ajax/)
